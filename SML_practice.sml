@@ -1,4 +1,25 @@
-﻿fun gcd(m,n):int = if m=n then n
+﻿val three = 3;
+three;
+
+val five = 3+2;
+five;
+
+three + five;
+
+fun double(x) = 2*x;
+double;
+
+fun max(x:int,y:int,z:int) =
+    if ((x>y) andalso (x>z)) then x
+        else (if (y>z) then y else z);
+max(3,2,2);
+
+fun factorial(x) = if x=0 then 1
+    else x*factorial(x-1);
+factorial(5);
+factorial(10);
+
+fun gcd(m,n):int = if m=n then n
                    else if m>n then gcd(m-n,n)
                    else gcd(m,n-m);
 
